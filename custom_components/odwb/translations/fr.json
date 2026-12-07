@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ODWB parkings",
+        "description": "Choisissez les groupes de parking d'Arlon à suivre et la fréquence d'interrogation de l'API ODWB.",
+        "data": {
+          "groups": "Groupes de parking",
+          "scan_interval": "Intervalle de mise à jour"
+        },
+        "data_description": {
+          "groups": "Les places disponibles sont récupérées pour chaque groupe sélectionné.",
+          "scan_interval": "Fréquence d'interrogation de l'API ODWB."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre l'API ODWB",
+      "no_groups": "Sélectionnez au moins un groupe de parking",
+      "unknown": "Erreur inattendue, consultez les logs"
+    },
+    "abort": {
+      "already_configured": "ODWB est déjà configuré"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Options ODWB",
+        "description": "Modifiez les groupes de parking suivis et l'intervalle de mise à jour.",
+        "data": {
+          "groups": "Groupes de parking",
+          "scan_interval": "Intervalle de mise à jour"
+        },
+        "data_description": {
+          "groups": "Les places disponibles sont récupérées pour chaque groupe sélectionné.",
+          "scan_interval": "Fréquence d'interrogation de l'API ODWB."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Impossible de joindre l'API ODWB",
+      "no_groups": "Sélectionnez au moins un groupe de parking",
+      "unknown": "Erreur inattendue, consultez les logs"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "free_spots": {
+        "name": "Places disponibles"
+      }
+    }
+  }
+}

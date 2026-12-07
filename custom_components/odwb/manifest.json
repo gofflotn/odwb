@@ -1,0 +1,12 @@
+{
+  "domain": "odwb",
+  "name": "ODWB Parkings (Arlon)",
+  "codeowners": ["@gofflotn"],
+  "config_flow": true,
+  "documentation": "https://github.com/gofflotn/odwb",
+  "integration_type": "service",
+  "iot_class": "cloud_polling",
+  "issue_tracker": "https://github.com/gofflotn/odwb/issues",
+  "requirements": [],
+  "version": "0.1.0"
+}

@@ -1,0 +1,54 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "ODWB parkings",
+        "description": "Choose the Arlon parking groups to track and how often to query the ODWB API.",
+        "data": {
+          "groups": "Parking groups",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "groups": "Available spots are fetched for each selected group.",
+          "scan_interval": "How often the ODWB API is queried."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach the ODWB API",
+      "no_groups": "Select at least one parking group",
+      "unknown": "Unexpected error, see logs"
+    },
+    "abort": {
+      "already_configured": "ODWB is already configured"
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "ODWB options",
+        "description": "Change the tracked parking groups and the update interval.",
+        "data": {
+          "groups": "Parking groups",
+          "scan_interval": "Update interval"
+        },
+        "data_description": {
+          "groups": "Available spots are fetched for each selected group.",
+          "scan_interval": "How often the ODWB API is queried."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Unable to reach the ODWB API",
+      "no_groups": "Select at least one parking group",
+      "unknown": "Unexpected error, see logs"
+    }
+  },
+  "entity": {
+    "sensor": {
+      "free_spots": {
+        "name": "Available spots"
+      }
+    }
+  }
+}
